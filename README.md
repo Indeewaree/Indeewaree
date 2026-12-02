@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:42A5F5&height=200&section=header&text=K.D.P.I.%20Bandara&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
-# Hi there, I'm Indeewaree 👋
+# Hi there, I'm Pabasara Indiewarie Bandara 👋
 
 ### Software Engineering Graduate
 
