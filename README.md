@@ -1,9 +1,9 @@
-﻿
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:42A5F5&height=200&section=header&text=K.D.P.I.%20Bandara&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
-# Hi there, I'm Pabasara Indiewarie Bandara ðŸ‘‹
+# Hi there, I'm Pabasara Indiewarie Bandara 👋
 
 ### Software Engineering Graduate
 
@@ -13,17 +13,17 @@ Passionate about technology, problem-solving and software development.
 
 ---
 
-## ðŸ‘©â€ðŸ’» About Me
+## 👩‍💻 About Me
 
-- ðŸŽ“ Software Engineering Graduate
-- ðŸ’» Interested in Software and Web Development
-- ðŸŒ± Continuously learning new technologies
-- ðŸš€ Passionate about building practical software solutions
-- ðŸ“ Based in Sri Lanka
+- 🎓 Software Engineering Graduate
+- 💻 Interested in Software and Web Development
+- 🌱 Continuously learning new technologies
+- 🚀 Passionate about building practical software solutions
+- 📍 Based in Sri Lanka
 
 ---
 
-## ðŸ› ï¸ Languages and Technologies
+## 🛠️ Languages and Technologies
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,php,git,github" />
@@ -31,7 +31,7 @@ Passionate about technology, problem-solving and software development.
 
 ---
 
-## ðŸ“‚ Featured Projects
+## 📂 Featured Projects
 
 | Project | Description |
 | --- | --- |
