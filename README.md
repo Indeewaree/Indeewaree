@@ -35,6 +35,7 @@ Passionate about technology, problem-solving and software development.
 
 | Project | Description |
 | --- | --- |
+| [Plantation Management System](https://github.com/Indeewaree/Plantation_Management_System) | Bilingual (Sinhala/English) mobile-first financial PWA built for a real-world client with React, TypeScript, Supabase, PostgreSQL (RLS) & Cloudflare Pages |
 | [Hotel Management System](https://github.com/Indeewaree/Hotel_Management_System) | Hotel management application |
 | [Book Recommendation System](https://github.com/Indeewaree/book_recommendation_system_01) | Book recommendation project |
 | [Employee Maintenance](https://github.com/Indeewaree/emp_maintainance) | Employee maintenance project |
